@@ -1,0 +1,2 @@
+import React from 'react'
+export class ErrorBoundary extends React.Component<{children:React.ReactNode},{error:Error|null}> { state:{error:Error|null}={error:null}; static getDerivedStateFromError(error:Error):{error:Error}{return {error}}; render(){const { error }=this.state; return error?<div className="fatal"><h1>Something went wrong</h1><p>{error.message}</p><button onClick={()=>location.reload()}>Reload Namma Biz</button></div>:this.props.children} }

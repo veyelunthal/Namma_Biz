@@ -1,0 +1,17 @@
+/* Global primary-action button behavior. Loaded after styles.css to override form button sizing. */
+.primary {
+  width: max-content;
+  min-width: 9.5rem;
+  padding: 12px 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .primary {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+}
